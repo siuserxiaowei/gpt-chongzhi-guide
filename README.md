@@ -1,3 +1,11 @@
+> **📦 本仓库已归档迁移（2026-12-03）**  
+> 最新版本已统一收拢至两个持续维护的主旗舰仓：  
+> - 国内个人/企业开票报销指南：**[chatgpt-china-invoice-reimbursement-guide](https://github.com/siuserxiaowei/chatgpt-china-invoice-reimbursement-guide)**  
+> - 港澳台繁体订阅与报账指南：**[hk-macau-chatgpt-guide-2026](https://github.com/siuserxiaowei/hk-macau-chatgpt-guide-2026)**  
+> **口径更正说明**：PayForGPT 当前仅支持**支付宝与人工/对公银行转账**（**微信暂不能付款**，不支持 USDT）；ChatGPT 原号开通不索要账号密码，需在官网 `/order` 订单页按指引提交有时效的一次性临时 `Session JSON`（系统不入库，开通后可退出所有设备撤销）。实时价格见 [payforgpt.com/price](https://payforgpt.com/price)。
+
+---
+
 # GPT充值 / GPT代充指南 2026：国内开通 ChatGPT Plus、Pro 与 Gemini、Grok 会员（支付宝微信可用）
 
 > **GPT充值 / GPT代充** 国内怎么弄？ChatGPT Plus、Pro 官网只认境外卡，支付宝微信付不了，这份手册讲清国内充值的四种付款路径、真实成本、Pro 5X 与 20X 怎么选、代充平台怎么挑。另附 Google Gemini（AI Pro / Ultra）、Grok（SuperGrok / Heavy）、Claude（Pro / Max）的开通方式。
